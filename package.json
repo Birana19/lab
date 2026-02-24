@@ -1,0 +1,11 @@
+{
+  "name": "se3040-lab03",
+  "version": "1.0.0",
+  "description": "Lab 03 NodeJS and GitHub Flow",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Your Name",
+  "license": "ISC"
+}
